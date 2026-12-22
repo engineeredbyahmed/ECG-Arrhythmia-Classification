@@ -1,3 +1,7 @@
+<p align="center">
+  <a href="https://raw.githubusercontent.com/engineeredbyahmed/engineeredbyahmed/main/ECG.png"><img src="https://raw.githubusercontent.com/engineeredbyahmed/engineeredbyahmed/main/ECG.png" alt="ECG arrhythmia classification" width="580"></a>
+</p>
+
 <h1 align="center">
 ECG Arrhythmia Classification
 </h1>
